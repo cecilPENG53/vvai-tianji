@@ -6,7 +6,7 @@
 
 采访建档、定位、选题、开头、写稿、复盘，一条线做完。资料只存在你自己的电脑上。
 
-![version](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v0.6.0-2f6feb)
+![version](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v0.7.0-2f6feb)
 ![edition](https://img.shields.io/badge/%E6%9C%AC%E5%9C%B0%E7%9F%A5%E8%AF%86%E5%BA%93%E7%89%88-%E4%B8%8D%E9%9C%80%E8%A6%81%E9%A3%9E%E4%B9%A6-1a7f37)
 ![hosts](https://img.shields.io/badge/%E6%94%AF%E6%8C%81-Claude_Code_%7C_Codex-d97757)
 ![os](https://img.shields.io/badge/%E7%B3%BB%E7%BB%9F-Windows-0078d4)
